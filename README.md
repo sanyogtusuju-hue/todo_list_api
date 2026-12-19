@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Taskboard: Full-Stack Task Manager (React + Express + MongoDB + JWT)
 
 ```
@@ -87,3 +88,7 @@ git remote add origin https://github.com/<your-username>/taskboard.git
 git push -u origin main
 ```
 Then set the repository to **Public** in Settings. Check that `.env` is not committed.
+=======
+# todo_list_api
+api
+>>>>>>> 8980f5c861f4042d0cc967562d50acb90d8bb678
